@@ -1,0 +1,6 @@
+"""Integration constants."""
+DOMAIN = "epaper_display"
+CONF_TOPIC_ROOT = "topic_root"
+DEFAULT_TOPIC_ROOT = "epaper-display"
+EVENT_DEVICE = f"{DOMAIN}_event"
+EVENT_ACTION_RESULT = f"{DOMAIN}_action_result"

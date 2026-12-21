@@ -1,0 +1,88 @@
+send_action:
+  name: Send display action
+  description: Publish a named Pi action. Execution results arrive asynchronously.
+  fields:
+    topic_root:
+      name: MQTT topic root
+      required: true
+      example: epaper-display
+      selector:
+        text:
+    name:
+      name: Action name
+      required: true
+      example: mode_status
+      selector:
+        text:
+    request_id:
+      name: Optional request ID echoed by the Pi
+      required: false
+      selector:
+        text:
+    arguments:
+      name: Named arguments
+      required: false
+      default: {}
+      selector:
+        object:
+get_status:
+  name: Get display status
+  description: Return the last observed MQTT state and action result, not a live device query.
+  fields:
+    topic_root:
+      name: MQTT topic root
+      description: Leave blank to list all loaded displays.
+      required: false
+      selector:
+        text:
+
+set_dashboard_entity:
+  name: Set dashboard test entity
+  description: Select one entity on the standard layout only.
+  fields:
+    topic_root:
+      name: MQTT topic root
+      required: true
+      example: epaper-display
+      selector:
+        text:
+    entity_id:
+      name: Entity
+      required: true
+      selector:
+        entity:
+    title:
+      name: Title override
+      required: false
+      selector:
+        text:
+    immediate:
+      name: Request immediate updates
+      default: false
+      selector:
+        boolean:
+set_dashboard:
+  name: Set dashboard
+  description: Validate and replace the saved layout for one display.
+  fields:
+    topic_root:
+      name: MQTT topic root
+      required: true
+      default: epaper-display
+      selector:
+        text:
+    layout:
+      name: Dashboard layout
+      required: true
+      selector:
+        object:
+reset_dashboard:
+  name: Reset dashboard
+  description: Replace the saved layout with the default and clear entity bindings.
+  fields:
+    topic_root:
+      name: MQTT topic root
+      required: true
+      default: epaper-display
+      selector:
+        text:

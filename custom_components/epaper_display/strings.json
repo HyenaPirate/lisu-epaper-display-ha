@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add E-Paper Display",
+        "description": "Enter the full MQTT topic root used by the Pi, without /availability or another suffix.",
+        "data": {"name": "Display name", "topic_root": "MQTT topic root"}
+      }
+    },
+    "error": {"invalid_topic_root": "Use a nonempty MQTT topic root without wildcards or spaces."},
+    "abort": {"already_configured": "This MQTT topic root is already registered."}
+  }
+}

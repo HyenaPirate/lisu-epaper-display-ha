@@ -1,0 +1,18 @@
+{
+  "domain": "epaper_display",
+  "name": "E-paper Display by Lisu",
+  "version": "3.0.0",
+  "config_flow": true,
+  "dependencies": [
+    "mqtt",
+    "frontend"
+  ],
+  "codeowners": [
+    "@Hyenapirate"
+  ],
+  "requirements": [],
+  "iot_class": "local_push",
+  "integration_type": "device",
+  "documentation": "https://github.com/Hyenapirate/lisu-epaper-display-ha",
+  "issue_tracker": "https://github.com/Hyenapirate/lisu-epaper-display-ha/issues"
+}
