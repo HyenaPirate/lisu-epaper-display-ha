@@ -15,7 +15,7 @@ async def register_panel(hass):
         require_admin=True,
         config={"_panel_custom": {
             "name": "epaper-display-editor",
-            "module_url": f"{url}/editor.js?v=3.0.0",
+            "module_url": f"{url}/editor.js?v=3.0.1",
             "embed_iframe": False, "trust_external": False,
         }},
     )

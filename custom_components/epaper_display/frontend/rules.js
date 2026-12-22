@@ -1,4 +1,4 @@
-import { paramPicker } from "./files.js?v=3.0.0";
+import { paramPicker } from "./files.js?v=3.0.1";
 const el = (tag, text = "") =>
   Object.assign(document.createElement(tag), { textContent: text });
 function btn(text, click, style = "") {

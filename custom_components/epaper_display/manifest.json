@@ -1,7 +1,7 @@
 {
   "domain": "epaper_display",
   "name": "E-paper Display by Lisu",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "config_flow": true,
   "dependencies": [
     "mqtt",

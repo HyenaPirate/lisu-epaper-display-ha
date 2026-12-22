@@ -1,5 +1,5 @@
-import {picker} from "./files.js?v=3.0.0";
-import {DevicePanel} from "./device.js?v=3.0.0";
+import {picker} from "./files.js?v=3.0.1";
+import {DevicePanel} from "./device.js?v=3.0.1";
 const copy = x => JSON.parse(JSON.stringify(x));
 const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
 const el = (tag,text) => Object.assign(document.createElement(tag),{textContent:text??""});
@@ -216,7 +216,7 @@ class Editor extends HTMLElement {
   start(){
     if(!this.isConnected||!this.h||this.started)return;
     this.started=true;
-    this.shadowRoot.innerHTML='<link rel="stylesheet" href="/epaper-display-assets/editor.css?v=3.0.0">'+
+    this.shadowRoot.innerHTML='<link rel="stylesheet" href="/epaper-display-assets/editor.css?v=3.0.1">'+
     '<header><button id="menu" aria-label="Menu">☰</button><h1>E-Paper Displays</h1><select id="display" aria-label="Display"></select><span id="status" class="muted"></span></header>'+
     '<main><nav class="actions" id="tabs"></nav><div id="management" hidden><div class="bar"><span id="notice" role="status"></span><button id="refreshPanel" class="push">Reload from Pi</button></div></div><div id="settingsPage" hidden></div><div id="filesPage" hidden></div><div id="devicePage" hidden></div><div id="eventsPage" hidden></div><div id="modesPage" hidden><nav id="modeNav" class="actions"></nav><div class="actions" id="rendererBar"><label>Renderer <select id="renderer"><option value="browser">Browser</option><option value="pi">Pi</option></select></label><button id="renderPi" class="primary" hidden>Render on Pi</button><small id="previewStatus" role="status"></small></div><div id="dashboardPage"><div class="bar"><h2>Dashboard editor</h2><span class="muted" id="msg" role="status"></span><button class="push" id="reload">Reload</button><button id="undo">Undo</button><button id="save" class="primary">Save layout</button></div>'+
     '<div id="error" role="alert"></div><div class="workspace"><section><div class="summary"><strong>800 × 480</strong><small id="dims"></small><label class="tick push" id="guideToggle"><input type="checkbox" id="guides" checked> Grid & selection</label></div>'+

@@ -1,5 +1,5 @@
-import {picker} from "./files.js?v=3.0.0";
-import {rulesPane} from "./rules.js?v=3.0.0";
+import {picker} from "./files.js?v=3.0.1";
+import {rulesPane} from "./rules.js?v=3.0.1";
 
 const modes=["Clock","Dashboard","OfflineDashboard","Picture"];
 const modeKey=(mode,key)=>mode==="Picture"?key==="picture_image":mode==="Clock"?key.startsWith("clock_"):

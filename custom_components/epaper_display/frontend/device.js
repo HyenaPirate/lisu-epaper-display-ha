@@ -1,6 +1,6 @@
-import {paramPicker,showFiles} from "./files.js?v=3.0.0";
-import {Terminal} from "./terminal.js?v=3.0.0";
-import {Management} from "./manage.js?v=3.0.0";
+import {paramPicker,showFiles} from "./files.js?v=3.0.1";
+import {Terminal} from "./terminal.js?v=3.0.1";
+import {Management} from "./manage.js?v=3.0.1";
 /* Device controls and event history live only in this browser panel. */
 const pretty = v => typeof v==="string"?v:JSON.stringify(v)??"—";
 const node = (tag,text="") => Object.assign(document.createElement(tag),{textContent:text});
